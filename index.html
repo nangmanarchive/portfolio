@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <link rel="shortcut icon" href="./images/nm-round.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>낭만 (NM); Romantic Archive</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+    <header class="Header" id="Header">
+        <nav class="navbar" id="navbar">
+            <div class="logo">
+                <img src="./images/nm_logo.svg" alt="로고">
+            </div>
+            <ul class="menu" id="menu">
+                <li><a href="#About">ABOUT</a></li>
+                <li class="profile-link"><a href="#About">PROFILE</a></li>
+                <li class="skill-link"><a href="#Skills">SKILL</a></li>
+                <li><a href="#Projects">PROJECT</a></li>
+                <li class="contact"><a href="#Contact">CONTACT</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+    <main>
+        <section class="Hero" id="HOME">
+            <div class="banner">
+                <img src="./images/NM_background.jpg" alt="낭만-포스터-배경" class="mobile-banner">
+                <div class="main-text">
+                    <h2>Welcome to<br>Romantic Archive.</h2>
+                </div>
+            </div>
+        </section>
+        <section class="About" id="About">
+            <div class="profile tab-content profile-tab active">
+                <div class="about-text">
+                    <h2 class="fade-text active">Creative Services</h2>
+                    <h2 class="fade-text">Art direction</h2>
+                </div>
+                <div class="about-main">
+                    <h2>THIS IS MY 'NM'.</h2>
+                    <p><b><i>So, what is your 'NM'?</i></b></p>
+                </div>
+                <div class="tab-menu">
+                    <button class="tab-btn active" data-tab="profile">PROFILE</button>
+                    <button class="tab-btn" data-tab="skills">SKILLS</button>
+                </div>
+                <div class="about-info">
+                    <div class="info-text">
+                        <h3>PROFILE.</h3>
+                        <p><b>Name</b>: 권현지 (Hyun Ji. Kwon)</p>
+                        <p><b>Birth</b>: 2007. 04. 16</p>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="info-text">
+                        <h3>EDUCATION.</h3>
+                        <p><b>성신여자대학교 서비스디자인공학과</b> (2026. 03 - )</p>
+                        <p><b>성신여자대학교 디자인 정동아리 US</b> (2026. 03. 23 - 11. 30)</p>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="info-text">
+                        <h3>EXPERIENCE.</h3>
+                        <p><b>교내 동아리 기획 전시회</b> (2026. 11. 19 - 11. 24)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="skills tab-content skills-tab" id="Skills">
+                <div class="skills-info">
+                    <div class="info-text">
+                        <h3>SKILL.</h3>
+                        <p>Figma | Adobe Photoshop | Adobe Illustrator</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="Projects" id="Projects">
+            <div class="swiper projects-swiper">
+                <div class="projects swiper-wrapper">
+                    <div class="card swiper-slide">
+                        <div class="card-text">
+                            <h4 class="mk">SM STATION : NCT LAB - MARK LEE<br>'CHILD' Unofficial Album Details<br>(Case Ver.)</h4>
+                            <p>마크의 솔로곡 'Child'의 쥬얼(케이스) 버전 앨범 자체 제작</p>
+                            <p class="period"><b>Period</b> 02. 03 - 02. 04 (2026)</p>
+                        </div>
+                        <img src="./images/child_preview.jpg" alt="마크-앨범" class="mk">
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="card-text">
+                            <h4 class="ty">TAEYONG The 1st Album 'WYLD'<br>Unofficial Album Details<br>(Digipack Ver.)</h4>
+                            <p>태용의 솔로 1집 정규 앨범 'WYLD'의 포스터 버전 앨범 자체 제작</p>
+                            <p class="period"><b>Period</b> 03. 21 - 03. 22 (2026)</p>
+                        </div>
+                        <img src="./images/ty_preview.jpg" alt="태용-앨범" class="ty">
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="card-text">
+                            <h4 class="jh">SM STATION : NCT LAB - JAEHYUN<br>'Forever Only' Unofficial Album Details (Case Ver.)</h4>
+                            <p>재현의 솔로곡 'Forever Only'의 쥬얼(케이스) 버전 앨범 자체 제작</p>
+                            <p class="period"><b>Period</b> 03. 26 - 03. 27 (2026)</p>
+                        </div>
+                        <img src="./images/jh_preview.jpg" alt="재현-앨범" class="jh">
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="card-text">
+                            <h4 class="jnjm-a">NCT JNJM The 1st Mini Album<br>'BOTH SIDES' Unofficial Digipack Album<br>Details (Side-A Ver.)</h4>
+                            <p>그룹 엔시티 제노재민의 1집 미니 앨범 'Both Sides'의 디지팩 버전 앨범 자체 제작</p>
+                            <p class="period"><b>Period</b> 05. 06 - 05. 07 (2026)</p>
+                        </div>
+                        <img src="./images/jnjm_album_a.jpg" alt="제노재민-앨범-A" class="jnjm-a">
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="card-text">
+                            <h4 class="jnjm-b">NCT JNJM The 1st Mini Album<br>'BOTH SIDES' Unofficial Digipack Album<br>Details (Side-B Ver.)</h4>
+                            <p>그룹 엔시티 제노재민의 1집 미니 앨범 'Both Sides'의 디지팩 버전 앨범 자체 제작</p>
+                            <p class="period"><b>Period</b> 05. 06 - 05. 07 (2026)</p>
+                        </div>
+                        <img src="./images/jnjm_album_b.jpg" alt="제노재민-앨범-B" class="jnjm-b">
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="card-text">
+                            <p class="sb">* 노트폴리오 픽 선정 (2026.11.21) *</p>
+                            <h4 class="h2h">Hearts2Hearts The 1st Mini Album 'FOCUS'<br>Unofficial Album Details (Poster Ver.)</h4>
+                            <p>그룹 하츠투하츠의 1집 미니 앨범 'FOCUS'의 포스터 버전 앨범 자체 제작</p>
+                            <p class="period"><b>Period</b> 10. 12 - 11. 09 (2026)</p>
+                        </div>
+                        <img src="./images/Album.jpg" alt="하투하-앨범">
+                    </div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-page"></div>
+            </div>
+        </section>
+        <section class="Contact" id="Contact">
+            <div class="Contact">
+                <div class="contact-info">
+                    <div class="info-text">
+                        <h3>CONTACT.</h3>
+                        <p><b>Mail</b> nangman.arc@gmail.com<br><b>Instagram</b> @nangman.arc<br><b>Notefolio</b> notefolio.net/nangman.arc</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 낭만 (NM); Romantic Archive. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/script.js" defer></script>
+</body>
+</html>
